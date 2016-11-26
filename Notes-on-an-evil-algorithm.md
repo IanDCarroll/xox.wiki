@@ -1,7 +1,7 @@
 ## A few notes on your ultimate destruction.  
 Just something to let you know I'm thinking about you... 
 
-#### First Idea:
+### First Idea:
 
 The algorithm could be unbeatable if it is able to:
 
@@ -16,12 +16,16 @@ The algorithm could be unbeatable if it is able to:
  7. __Establish a stronghold:__ If the center square is taken, take a corner square.
  8. __Whatever:__ If the center and all the corner squares are taken, take whatever remains. (sides are undesirable)
 
-These strategies should work regardless of whether it plays first or second.
+These strategies should work regardless of whether it plays first or second. I don't know how these strategies will hold in the context of other board dimensions.
 
-#### Second Idea:
+### Second Idea:
 
-__On the other hand,__ there may be another way to do it by using a series of 48 board states to test against, and returning the propper response to each. That is how the <a href="http://constructingmodernknowledge.com/wp-content/uploads/2013/03/TinkerToy-Computer-Dewdney-article.pdf">tinkertoy tic-tac-toe</a> worked. Reproducing that in software would not be too hard, though could be less elegant than another method.
+On the other hand, there may be another way to do it by using a series of 48 board states to test against, and returning the propper response to each. That is how the <a href="http://constructingmodernknowledge.com/wp-content/uploads/2013/03/TinkerToy-Computer-Dewdney-article.pdf">tinkertoy tic-tac-toe</a> worked. Reproducing that in software would not be too hard, though could be less elegant than another method.
 
-#### Third Idea:
+Not to mention it's more brittle. What would I do if I wanted to play any <a href="https://en.wikipedia.org/wiki/M,n,k-game">m,n,k-game</a>?
 
-__On the third hand,__ There may be a CS way. I am only vaguely aware of this, but noughts and crosses is a game tree that can be searched using a minimax method with unlimited depth. The trick is that perfect games end in a tie, how would you go about finding the optimal way to tie? That's heavy on theory, and I have not the foggiest clue right now of how to turn that into actual code. More research required for that...
+### Third Idea:
+
+On the third hand, There may be a CS way. I am only vaguely aware of this, but noughts and crosses is a game tree that can be searched using a minimax method with unlimited depth. The trick is that perfect games end in a tie, how would you go about finding the optimal way to tie? That's heavy on theory, and I have not the foggiest clue right now of how to turn that into actual code. More research required for that...
+
+There might be limits to brute forcing the entire game tree. I'm not sure what the wait times will be when it starts getting to larger games.
